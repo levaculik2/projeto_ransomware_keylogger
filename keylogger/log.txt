@@ -1,0 +1,16 @@
+[Key.up][Key.up][Key.up][Key.up]
+source	.ven			[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]vem[BACKSPACE]n	[BACKSPACE][BACKSPACE][BACKSPACE].ven			[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]cd ..
+ls -l
+cd  ..
+ls -l
+pyton	[BACKSPACE][BACKSPACE]hon3 ve[BACKSPACE][BACKSPACE]-m venv .venv
+						source .ven	b	ac	
+cd Estu			ke			[BACKSPACE][BACKSPACE]Ke	
+ls -l
+python3 key	
+[Key.up][Key.up][Key.up][Key.up][Key.up][Key.up][Key.up][Key.up][Key.up][Key.up][Key.up][Key.up][Key.up][Key.up][Key.up][Key.up][Key.up][Key.up][Key.up][Key.up][Key.up][Key.down][Key.up][Key.up][Key.up]
+[Key.delete][Key.up][Key.up]
+			dasdasd
+leandro
+vaculik
+	
